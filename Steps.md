@@ -13,6 +13,7 @@
 **5)Emotional Stability:**<br>
 &nbsp;&nbsp;&nbsp;i)Dont blame anyone<br>
 **6)Courage:**<br>
+
 &nbsp;&nbsp;&nbsp;i)
 
 **Articulation :** <br>
@@ -30,4 +31,7 @@
 
 &nbsp;&nbsp;&nbsp;Try to have a network not for getting benefits ,getting benefit is only a byproduct<br>
 
+**Psychology of People :** <br>
+
+<img width="619" height="450" alt="Screenshot 2026-05-02 at 9 59 01 PM" src="https://github.com/user-attachments/assets/fcec9c31-20ac-4be4-872e-942530d06524" />
 
