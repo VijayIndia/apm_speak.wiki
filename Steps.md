@@ -1,7 +1,9 @@
 **Rules to follow Everyday :** <br><br>
 **1)Gratitude:**<br>
     &nbsp;&nbsp;&nbsp;i)Wakeup - put "I am grateful" in telegram<br>
-   &nbsp;&nbsp;&nbsp;ii)Habit Tracker - <br>
+    &nbsp;&nbsp;&nbsp;ii)Before going to sleep - "I am grateful"<br>
+    &nbsp;&nbsp;&nbsp;iii)When something didn't work for you - "Either be grateful or fearful"<br>
+   &nbsp;&nbsp;&nbsp;iii)Habit Tracker - <br>
 **2)Respectful:**<br>
    &nbsp;&nbsp;&nbsp;i)Before sleep -  <br>
 **3)Integrity:**<br>
