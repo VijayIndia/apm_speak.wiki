@@ -1,10 +1,23 @@
-**Gratitude:**<br>
+**Rules to follow Everyday :** <br><br>
+**1)Gratitude:**<br>
     &nbsp;&nbsp;&nbsp;i)Wakeup - put "I am grateful" in telegram<br>
    &nbsp;&nbsp;&nbsp;ii)Habit Tracker - <br>
-**Respectful:**<br>
+**2)Respectful:**<br>
    &nbsp;&nbsp;&nbsp;i)Before sleep -  <br>
-**Integrity:**<br>
+**3)Integrity:**<br>
    &nbsp;&nbsp;&nbsp;i)Be Man of Words<br>
-**Commitment:**<br>
+**4)Commitment:**<br>
    &nbsp;&nbsp;&nbsp;i)Baby steps<br>
+**5)Emotional Stability:**<br>
+&nbsp;&nbsp;&nbsp;i)Dont blame anyone<br>
+**6)Courage:**<br>
+&nbsp;&nbsp;&nbsp;i)
+
+**Articulation :** <br>
+
+&nbsp;&nbsp;&nbsp;1)Think in terms of output outcome<br>
+&nbsp;&nbsp;&nbsp;2)One idea at a time<br>
+&nbsp;&nbsp;&nbsp;3)Pause intentially<br>
+&nbsp;&nbsp;&nbsp;4)Close the loope(Summarize)<br>
+
 
