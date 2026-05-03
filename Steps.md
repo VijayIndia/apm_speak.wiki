@@ -19,5 +19,13 @@
 &nbsp;&nbsp;&nbsp;2)One idea at a time<br>
 &nbsp;&nbsp;&nbsp;3)Pause intentially<br>
 &nbsp;&nbsp;&nbsp;4)Close the loope(Summarize)<br>
+&nbsp;&nbsp;&nbsp;5)Writing-down ideas helps me better<br>
+
+**Serious face :** <br>
+&nbsp;&nbsp;&nbsp;i)Overcome serious face by having good networking with people <br>
+
+**Importance of Networking :** <br>
+
+&nbsp;&nbsp;&nbsp;Try to have a network not for getting benefits ,getting benefit is only a byproduct<br>
 
 
