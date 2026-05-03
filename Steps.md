@@ -5,4 +5,6 @@
    &nbsp;&nbsp;&nbsp;i)Before sleep -  <br>
 **Integrity:**<br>
    &nbsp;&nbsp;&nbsp;i)Be Man of Words<br>
+**Commitment:**<br>
+   &nbsp;&nbsp;&nbsp;i)Baby steps<br>
 
